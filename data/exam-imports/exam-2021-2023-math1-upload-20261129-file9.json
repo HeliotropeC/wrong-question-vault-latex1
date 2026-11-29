@@ -1,0 +1,90 @@
+{
+  "batch": "exam-2021-2023-math1-upload-20261129-file9",
+  "sourceFile": "【无间隔】数学一09-26年真题做题本6.10(9).pdf",
+  "uploadFileId": "file_0000000035ac81fabfad55b69113750e",
+  "sourcePages": 9,
+  "printedPages": [
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52
+  ],
+  "markedQuestionsByYear": {
+    "2021": [
+      7,
+      13,
+      15,
+      18,
+      21,
+      22
+    ],
+    "2022": [
+      7,
+      10,
+      12,
+      13,
+      14,
+      18,
+      19,
+      20,
+      22
+    ],
+    "2023": [
+      2,
+      4,
+      7,
+      11,
+      13,
+      14,
+      15,
+      16,
+      17,
+      19,
+      20
+    ]
+  },
+  "addedIds": [
+    "exam-2021-math1-q13",
+    "exam-2021-math1-q15",
+    "exam-2021-math1-q18",
+    "exam-2021-math1-q22",
+    "exam-2022-math1-q07",
+    "exam-2022-math1-q10",
+    "exam-2022-math1-q12",
+    "exam-2022-math1-q13",
+    "exam-2022-math1-q14",
+    "exam-2022-math1-q18",
+    "exam-2022-math1-q19",
+    "exam-2022-math1-q20",
+    "exam-2022-math1-q22",
+    "exam-2023-math1-q02",
+    "exam-2023-math1-q04",
+    "exam-2023-math1-q07",
+    "exam-2023-math1-q11",
+    "exam-2023-math1-q13",
+    "exam-2023-math1-q14",
+    "exam-2023-math1-q15",
+    "exam-2023-math1-q16",
+    "exam-2023-math1-q17",
+    "exam-2023-math1-q19",
+    "exam-2023-math1-q20"
+  ],
+  "mergedIds": [
+    "daily-20261112-linear-block-rank-ba-columnspace",
+    "daily-20261112-linear-orthogonal-diagonalization-positive-square-root"
+  ],
+  "individuallyReadableDeductions": {
+    "2021-21": 6,
+    "2021-22": 12,
+    "2023-17": 10,
+    "2023-19": 3,
+    "2023-20": 8
+  },
+  "unassignedNotation": "2022第48页右侧−25为汇总批注，未分配逐题扣分。",
+  "verification": "红圈题号26道，新增24、合并2，保留历史ID、状态和笔记。"
+}
